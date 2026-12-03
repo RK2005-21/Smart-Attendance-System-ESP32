@@ -37,7 +37,7 @@ and record their attendance.
 6. The system prevents duplicate attendance entries.
 
 ## Simulation
-Developed and tested using Wokwi simulation.
+https://wokwi.com/projects/478592210806587393
 
 ## Project Status
 Simulation and functional testing completed.
