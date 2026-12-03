@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "author": "Meenatchi Karthika",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": -595.2,
+      "left": -1070.36,
+      "attrs": {}
+    },
+    { "type": "board-mfrc522", "id": "rfid1", "top": -588.25, "left": -1340.56, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": -588.8,
+      "left": -1684,
+      "attrs": { "pins": "i2c" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -612,
+      "left": -747,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "rfid1:SDA", "esp:5", "green", [ "h-9.6", "v-105.6" ] ],
+    [ "rfid1:SCK", "esp:18", "green", [ "h0" ] ],
+    [ "rfid1:MOSI", "esp:23", "green", [ "h268.8", "v-105.6", "h124.8" ] ],
+    [ "rfid1:MISO", "esp:19", "green", [ "h-57.6", "v144" ] ],
+    [ "rfid1:GND", "esp:GND.1", "black", [ "h-9.6", "v115.2" ] ],
+    [ "rfid1:3.3V", "esp:3V3", "green", [ "h249.6", "v-115.2" ] ],
+    [ "lcd1:GND", "esp:GND.2", "black", [ "h0" ] ],
+    [ "lcd1:VCC", "esp:5V", "red", [ "h-105.6", "v220.9", "h-201.6", "v-48" ] ],
+    [ "lcd1:SDA", "esp:21", "green", [ "h0" ] ],
+    [ "lcd1:SCL", "esp:22", "green", [ "h0" ] ],
+    [ "rfid1:RST", "esp:27", "green", [ "h403.2", "v115.2" ] ],
+    [ "bz1:2", "esp:25", "green", [ "v0" ] ],
+    [ "bz1:1", "esp:GND.2", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
