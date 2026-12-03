@@ -41,3 +41,6 @@ https://wokwi.com/projects/478592210806587393
 
 ## Project Status
 Simulation and functional testing completed.
+## Project Circuit Diagram
+
+![Smart Attendance System Circuit](circuit-diagram.png)
